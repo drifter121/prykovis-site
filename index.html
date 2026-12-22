@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prykovis — Rent Management | Coming Soon</title>
+  <style>
+    :root {
+      --navy-deep: #0b1628;
+      --navy-card: #12213b;
+      --copper: #c88d65;
+      --copper-light: #e0ad89;
+      --text-main: #f4f6f9;
+      --text-muted: #9ba8bc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--navy-deep);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 680px;
+      background-color: var(--navy-card);
+      border: 1px solid rgba(200, 141, 101, 0.25);
+      border-radius: 12px;
+      padding: 48px 36px;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    }
+
+    .monogram {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--copper);
+      border-radius: 12px;
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--copper);
+      letter-spacing: 1px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--copper-light);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      color: var(--copper);
+      font-weight: 500;
+      margin-bottom: 24px;
+      letter-spacing: 1px;
+    }
+
+    .divider {
+      width: 48px;
+      height: 2px;
+      background-color: var(--copper);
+      margin: 0 auto 24px;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 15px;
+      max-width: 520px;
+      margin: 0 auto 32px;
+    }
+
+    .pillars {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .pillar {
+      font-size: 13px;
+      color: var(--text-main);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 8px 14px;
+      border-radius: 6px;
+      background-color: rgba(11, 22, 40, 0.5);
+    }
+
+    .cta {
+      display: inline-block;
+      background-color: var(--copper);
+      color: var(--navy-deep);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 28px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+
+    .cta:hover {
+      background-color: var(--copper-light);
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--text-muted);
+      opacity: 0.75;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 36px 24px;
+      }
+
+      h1 {
+        font-size: 28px;
+        letter-spacing: 3px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <img src="logo.png" alt="Prykovis logo" style="width: 96px; height: auto; margin-bottom: 24px;" />
+    <div class="badge">Coming Soon</div>
+    <h1>Prykovis</h1>
+    <div class="subtitle">Property & Financial Management</div>
+    <div class="divider"></div>
+    <p>
+      We are building a centralized, property management platform that replaces manual rent tracking with automated bank reconciliation. Grounded in clean architecture, dependable engineering, and consistent data standards, it is built to maintain strict integrity as modern property portfolios scale across clients and reporting periods.
+    </p>
+
+    <div class="pillars">
+      <div class="pillar">Rent Collection</div>
+      <div class="pillar">Bank Reconciliation</div>
+      <div class="pillar">Portfolio Reporting</div>
+	  <div class="pillar">Financial Management</div>
+    </div>
+
+    <a class="cta" href="mailto:hello@prykovis.com">Get in Touch</a>
+  </main>
+
+  <footer>
+    &copy; 2026 Prykovis. All rights reserved.
+  </footer>
+</body>
+</html>
